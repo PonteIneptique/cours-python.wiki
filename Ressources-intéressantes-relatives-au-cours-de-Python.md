@@ -22,6 +22,13 @@ Source : https://github.com/PonteIneptique/pyperseus-treebank
 
 Petite application permettant d'annoter de corriger des annotations grammaticales. Le fonctionnement général est simple, le javascript est la partie un peu compliquée.
 
+Fonctionnalités : SQL
 Niveau de complexité : Un peu plus élevé que le reste
 Lien : https://github.com/hipster-philology/pandora-postcorrect-app
 
+## Digital Milliet
+
+Application pour la mise en ligne de corpus en histoire de l'art sur les pratiques dans l'antiquité. L'application en elle-même est simple, facile à utiliser. La complexité vient majoritairement de l'utilisation de MongoDB (une base de données document JSON)
+
+Source : https://github.com/perseids-project/digital_milliet
+Instance : https://digmill.perseids.org/
