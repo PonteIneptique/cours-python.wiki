@@ -1,0 +1,26 @@
+# Examples de morceaux de code
+
+- 10 petits "programmes" : https://wiki.python.org/moin/SimplePrograms
+
+# Exemples de production python simple
+
+## Pandora Post Correct App
+
+Petite application permettant d'annoter de corriger des annotations. Le fonctionnement général est simple, le javascript est la partie un peu compliquée.
+
+Lien : https://github.com/hipster-philology/pandora-postcorrect-app
+
+## Arethusa Grammar
+
+Générateur de configuration Json pour Arethusa. Avec quelques champs, fournit un fichier de configuration zippé prévu pour Arethusa (Bugue actuellement dû à l'absence de tests unitaires qui ne vérifient pas le bon fonctionnement après des changements)
+
+Source : https://github.com/PonteIneptique/arethusa-grammar
+Instance : http://arethusa-grammar.herokuapp.com/
+
+## PyPerseus-Treebank
+
+Parseur de fichier XML d'analyse syntaxique avec un outil de conversion
+
+Temps de développement : 3h environ.
+Source : https://github.com/PonteIneptique/pyperseus-treebank 
+
